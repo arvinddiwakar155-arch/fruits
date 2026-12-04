@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services</title>
+
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8fff5;
+        }
+
+        /* Main Services Section */
+
+        .services {
+            width: 100%;
+            padding: 70px 8%;
+        }
+
+        /* Heading */
+
+        .service-heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .service-heading p {
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #6a9c32;
+            margin-bottom: 10px;
+        }
+
+        .service-heading h1 {
+            font-size: 42px;
+            color: #222;
+            margin-bottom: 15px;
+        }
+
+        .service-heading span {
+            display: block;
+            max-width: 650px;
+            margin: auto;
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Cards Container */
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        /* Service Card */
+
+        .service-card {
+            background-color: white;
+            padding: 35px 25px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.4s;
+        }
+
+        /* Card Hover */
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Icon */
+
+        .service-icon {
+            height: 70px;
+            width: 70px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #eaf7dc;
+        }
+
+        .service-icon i {
+            font-size: 32px;
+            color: #6a9c32;
+        }
+
+        /* Card Heading */
+
+        .service-card h2 {
+            font-size: 23px;
+            color: #222;
+            margin-bottom: 15px;
+        }
+
+        /* Card Paragraph */
+
+        .service-card p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        /* Read More */
+
+        .service-card a {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #6a9c32;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .service-card a:hover {
+            background-color: #456d1d;
+        }
+
+        /* Tablet */
+
+        @media (max-width: 900px) {
+
+            .service-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .service-heading h1 {
+                font-size: 35px;
+            }
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+
+            .services {
+                padding: 50px 20px;
+            }
+
+            .service-container {
+                grid-template-columns: 1fr;
+            }
+
+            .service-heading h1 {
+                font-size: 30px;
+            }
+
+            .service-card {
+                padding: 30px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header id="header"></header>
+
+    <section class="services">
+
+        <div class="service-heading">
+
+            <p>WHAT WE OFFER</p>
+
+            <h1>Our Services</h1>
+
+            <span>
+                We provide fresh fruits, easy ordering and reliable delivery
+                services for every customer.
+            </span>
+
+        </div>
+
+        <div class="service-container">
+
+            <!-- Service 1 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-apple-whole"></i>
+                </div>
+
+                <h2>Fresh Fruits</h2>
+
+                <p>
+                    We provide fresh and high-quality fruits carefully
+                    selected from trusted farmers.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+            <!-- Service 2 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+
+                <h2>Fast Delivery</h2>
+
+                <p>
+                    Get your favorite fruits delivered safely and quickly
+                    directly to your doorstep.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+            <!-- Service 3 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+                <h2>Online Ordering</h2>
+
+                <p>
+                    Order your favorite fruits online with a simple,
+                    quick and convenient ordering process.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+            <!-- Service 4 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-box"></i>
+                </div>
+
+                <h2>Safe Packaging</h2>
+
+                <p>
+                    Our fruits are packed carefully to protect their
+                    freshness and quality during delivery.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+            <!-- Service 5 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <h2>Bulk Orders</h2>
+
+                <p>
+                    We accept bulk fruit orders for parties, offices,
+                    events and special occasions.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+            <!-- Service 6 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h2>Customer Support</h2>
+
+                <p>
+                    Our support team is always ready to help you with
+                    your orders and queries.
+                </p>
+
+                <a href="#">Read More</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script>
+
+        fetch('./layout/header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+
+        fetch('./layout/footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+
+    </script>
+
+</body>
+</html>

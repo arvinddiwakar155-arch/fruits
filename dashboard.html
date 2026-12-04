@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshFruit | Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <img src="image/logo.jpg" alt="FreshFruit Logo">
+            <h2>Fresh<span>Fruit</span></h2>
+        </div>
+
+        <div class="admin-profile">
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+                <h4>Admin User</h4>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li class="active" data-page="dashboard">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </li>
+
+            <li data-page="products">
+                <i class="fa-solid fa-apple-whole"></i>
+                <span>Products</span>
+            </li>
+
+            <li data-page="categories">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Categories</span>
+            </li>
+
+            <li data-page="orders">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Orders</span>
+            </li>
+
+            <li data-page="customers">
+                <i class="fa-solid fa-users"></i>
+                <span>Customers</span>
+            </li>
+
+            <li data-page="payments">
+                <i class="fa-solid fa-wallet"></i>
+                <span>Payments</span>
+            </li>
+
+            <li data-page="reports">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Reports</span>
+            </li>
+
+            <li data-page="settings">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </li>
+        </ul>
+
+        <div class="logout">
+            <button id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="top-left">
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div>
+                    <h2 id="pageTitle">Dashboard</h2>
+                    <p>Welcome back, Admin!</p>
+                </div>
+            </div>
+
+            <div class="top-right">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="globalSearch" placeholder="Search...">
+                </div>
+
+                <button class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="top-profile">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Admin</span>
+                </div>
+            </div>
+
+        </header>
+
+        <section class="dashboard-page" id="dashboardPage">
+
+            <div class="welcome-box">
+                <div>
+                    <h2>Welcome to FreshFruit Admin!</h2>
+                    <p>Manage your fruit store and grow your business.</p>
+                </div>
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <div>
+                        <p>Total Products</p>
+                        <h2 id="totalProducts">120</h2>
+                        <small>Available products</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div>
+                        <p>Total Orders</p>
+                        <h2 id="totalOrders">450</h2>
+                        <small>All orders</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <p>Total Customers</p>
+                        <h2 id="totalCustomers">280</h2>
+                        <small>Registered customers</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+                    <div>
+                        <p>Total Revenue</p>
+                        <h2 id="totalRevenue">₹85,500</h2>
+                        <small>Overall sales</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="charts-grid">
+
+                <div class="content-card">
+                    <div class="card-heading">
+                        <div>
+                            <h3>Sales Overview</h3>
+                            <p>Monthly revenue report</p>
+                        </div>
+                        <span>This Year</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="salesChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-heading">
+                        <div>
+                            <h3>Order Status</h3>
+                            <p>Current order details</p>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="orderChart"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="content-card table-card">
+
+                <div class="card-heading">
+                    <div>
+                        <h3>Recent Orders</h3>
+                        <p>Latest customer orders</p>
+                    </div>
+                    <button class="view-btn" data-page="orders">View All</button>
+                </div>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Product</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="ordersTable">
+                            <tr>
+                                <td>#FF101</td>
+                                <td>Rahul Kumar</td>
+                                <td>Fresh Apple</td>
+                                <td>28 Nov 2026</td>
+                                <td>₹500</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#FF102</td>
+                                <td>Amit Sharma</td>
+                                <td>Orange</td>
+                                <td>28 Nov 2026</td>
+                                <td>₹350</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#FF103</td>
+                                <td>Priya Singh</td>
+                                <td>Mango</td>
+                                <td>27 Nov 2026</td>
+                                <td>₹800</td>
+                                <td><span class="status cancelled">Cancelled</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#FF104</td>
+                                <td>Rohit Verma</td>
+                                <td>Banana</td>
+                                <td>27 Nov 2026</td>
+                                <td>₹250</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <footer>
+                <p>© 2026 FreshFruit Admin Dashboard. All Rights Reserved.</p>
+            </footer>
+
+        </section>
+
+        <section class="other-page" id="otherPage">
+            <div class="content-card">
+                <h2 id="sectionTitle">Products</h2>
+                <p id="sectionDescription">Manage your FreshFruit store.</p>
+                <div id="sectionContent"></div>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

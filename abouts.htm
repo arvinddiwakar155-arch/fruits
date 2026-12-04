@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>About FreshFruit</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .about-section {
+            width: 90%;
+            max-width: 1200px;
+            margin: 70px auto;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        /* IMAGE */
+
+        .about-image {
+            width: 48%;
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 25px;
+            display: block;
+        }
+
+        .about-image::after {
+            content: "";
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border: 8px solid #f4a261;
+            left: -20px;
+            bottom: -20px;
+            border-radius: 20px;
+            z-index: -1;
+        }
+
+        /* CONTENT */
+
+        .about-content {
+            width: 52%;
+        }
+
+        .about-small {
+            color: green;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .about-content h1 {
+            font-size: 44px;
+            line-height: 1.2;
+            color: #222;
+            margin-bottom: 20px;
+        }
+
+        .about-text {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        /* POINTS */
+
+        .about-points {
+            margin-top: 25px;
+        }
+
+        .point {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .point > span {
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e7f5e8;
+            color: green;
+            border-radius: 50%;
+            font-size: 18px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .point h3 {
+            font-size: 17px;
+            color: #222;
+            margin-bottom: 3px;
+        }
+
+        .point p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* BUTTON */
+
+        .about-btn {
+            margin-top: 15px;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 7px;
+            background: green;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .about-btn:hover {
+            background: darkgreen;
+            transform: translateY(-2px);
+        }
+
+        /* TABLET */
+
+        @media (max-width: 900px) {
+            .about-section {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .about-image,
+            .about-content {
+                width: 100%;
+            }
+
+            .about-image img {
+                height: 400px;
+            }
+
+            .about-content h1 {
+                font-size: 36px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+            .about-section {
+                width: 92%;
+                margin: 50px auto;
+            }
+
+            .about-image img {
+                height: 300px;
+            }
+
+            .about-content h1 {
+                font-size: 30px;
+            }
+
+            .about-text {
+                font-size: 15px;
+            }
+
+            .about-image::after {
+                width: 60px;
+                height: 60px;
+                left: -10px;
+                bottom: -10px;
+                border-width: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="header"></header>
+
+    <section class="about-section">
+
+        <div class="about-image">
+            <img src="image/h.jpg" alt="Fresh Fruits">
+        </div>
+
+        <div class="about-content">
+
+            <p class="about-small">ABOUT FRESHFRUIT</p>
+
+            <h1>Fresh Fruits, Healthy Life</h1>
+
+            <p class="about-text">
+                At FreshFruit, we believe that healthy food should be fresh,
+                tasty and easily available. We bring carefully selected fruits
+                directly to your doorstep.
+            </p>
+
+            <p class="about-text">
+                From farm-fresh apples and juicy oranges to seasonal mangoes
+                and delicious grapes, we focus on quality, freshness and
+                customer satisfaction.
+            </p>
+
+            <div class="about-points">
+
+                <div class="point">
+                    <span>✓</span>
+                    <div>
+                        <h3>Fresh Quality</h3>
+                        <p>Fresh and carefully selected fruits.</p>
+                    </div>
+                </div>
+
+                <div class="point">
+                    <span>✓</span>
+                    <div>
+                        <h3>Fast Delivery</h3>
+                        <p>Fresh fruits delivered to your doorstep.</p>
+                    </div>
+                </div>
+
+                <div class="point">
+                    <span>✓</span>
+                    <div>
+                        <h3>Best Service</h3>
+                        <p>We always care about our customers.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="about-btn">
+                Explore Our Fruits
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script>
+        fetch('./layout/header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+
+        fetch('./layout/footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    <title>My Website</title>
+
+    <style>
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 30px;
+            background-color: #f8f1f1;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgb(11, 11, 11);
+            font-size: 24px;
+            font-weight: bold;
+
+        }
+
+        .header button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+        }
+
+        .header button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: #f8f1f1;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+        }
+
+        .navbar {
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar a {
+            color: rgb(24, 24, 24);
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        #sec {
+            height: 800px;
+            width: 100%;
+
+        }
+
+        #fruits1 {
+            height: 400px;
+            width: 45%;
+
+            float: left;
+        }
+
+        #fruits1 h1 {
+
+            margin-top: 30px;
+            margin-left: 20px;
+
+        }
+
+        #fruits1 h2 {
+            font-size: 60px;
+            margin-top: -30px;
+            color: rgb(62, 218, 62);
+            margin-left: 20px;
+            font-weight: 70px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        #fruits1 p {
+            font-size: 15px;
+            margin-top: -30px;
+            margin-left: 20px;
+
+            font-family: sans-serif;
+        }
+
+        #fruits1 button {
+
+
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            margin-left: 20px;
+            margin-top: 30px;
+            border-radius: 2px 30px 2px 30px;
+        }
+
+        #fruits1 button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: #f8f1f1;
+        }
+
+        #fruits {
+            height: 400px;
+            width: 45%;
+
+            float: left;
+            margin-left: 60px;
+
+
+        }
+
+        #fruits img {
+            height: 400px;
+            width: 70%;
+            margin-left: 200px;
+
+        }
+
+        #fruits2 {
+            height: 400px;
+            width: 45%;
+
+            float: left;
+            margin-left: 40px;
+        }
+
+        #fruits2 img {
+            height: 400px;
+            width: 100%;
+
+
+        }
+
+        #fruits3 {
+            height: 400px;
+            width: 45%;
+
+            float: left;
+            margin-left: 40px;
+        }
+
+        #box {
+            height: 160px;
+            width: 100%;
+
+        }
+
+        #box img {
+            height: 40px;
+            width: 100px;
+            position: absolute;
+            margin-top: 110px;
+            margin-left: 370px;
+            ;
+
+        }
+
+        #box h3 {
+            font-size: 30px;
+            margin-left: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+
+        }
+
+        #box p {
+            font-size: 15px;
+            margin-top: -20px;
+            margin-left: 20px;
+            position: relative;
+            font-family: sans-serif;
+        }
+
+        .boxa {
+            height: 160px;
+            width: 130px;
+            box-shadow: 0px 2px 9px black;
+            margin-left: 6px;
+            float: left;
+            border-radius: 2px 9px 2px 10px;
+            margin-top: 20px;
+            /* margin-left: 10px; */
+        }
+
+        .boxa h1 {
+            margin-left: 10px;
+            float: left;
+
+
+        }
+
+        #boxb {
+            height: 160px;
+            width: 100%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .boxb {
+            height: 160px;
+            width: 40%;
+
+            float: left;
+        }
+
+        .boxbc {
+            height: 75px;
+            width: 100%;
+
+
+        }
+
+        .boxbc button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+            transform: all is scale(0.7);
+            transition: 0.4s;
+        }
+
+        .boxbc button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: aliceblue;
+        }
+
+
+        #boxc {
+            height: 400px;
+            width: 100%;
+            margin-top: 30px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .ca {
+            height: 160px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+        }
+
+        .ca img {
+            height: 160px;
+            width: 100%;
+        }
+
+        #boxd {
+            height: 350px;
+            width: 100%;
+            margin-top: 30px;
+
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .da {
+            height: 340px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+            background-image: url(../g.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 60%;
+        }
+
+        .da p {
+            text-align: center;
+            margin-top: 220px;
+        }
+
+        .da button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+        }
+
+        .db {
+            height: 340px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+            background-image: url(../d.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 60%;
+        }
+
+        .db p {
+            text-align: center;
+            margin-top: 220px;
+        }
+
+        .db button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+        }
+
+        .da button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: aliceblue;
+        }
+
+        .dc button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: aliceblue;
+        }
+
+        .dd button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: aliceblue;
+        }
+
+        .de button:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background-color: blue;
+            color: aliceblue;
+        }
+
+        .dc {
+            height: 340px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+            background-image: url(../c.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 60%;
+        }
+
+        .dc p {
+            text-align: center;
+            margin-top: 220px;
+        }
+
+        .dc button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+        }
+
+        .dd {
+            height: 340px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+            background-image: url(../b.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 60%;
+        }
+
+        .dd p {
+            text-align: center;
+            margin-top: 220px;
+        }
+
+        .dd button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+        }
+
+        .de {
+            height: 340px;
+            width: 200px;
+            box-shadow: 0px 0px 4px black;
+            float: left;
+            background-image: url(../a.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 60%;
+        }
+
+        .de p {
+            text-align: center;
+            margin-top: 220px;
+        }
+
+        .de button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(42, 232, 42);
+            color: white;
+            border: none;
+            border-radius: 2px 30px 2px 30px;
+            cursor: pointer;
+        }
+
+
+
+
+        .footer {
+            margin-top: 70px;
+            background: #123b22;
+            color: white;
+        }
+
+        .footer-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 0;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+            gap: 40px;
+        }
+
+        .footer-box {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-box h2 {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .footer-box h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .footer-box p {
+            color: #d5e4d8;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .footer-box a {
+            color: #d5e4d8;
+            text-decoration: none;
+            margin-bottom: 12px;
+            transition: 0.3s;
+        }
+
+        .footer-box a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .social {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .social a {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #b8d6bd;
+            border-radius: 50%;
+            color: white;
+            font-weight: bold;
+        }
+
+        .footer-box input {
+            padding: 12px;
+            border: none;
+            outline: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .footer-box button {
+            margin-top: 8px;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background: orange;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .footer-box button:hover {
+            background: darkorange;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #477154;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .footer-bottom p {
+            color: #d5e4d8;
+        }
+
+
+        @media (max-width: 900px) {
+            .order-section {
+                flex-direction: column;
+            }
+
+            .order-image,
+            .order-content {
+                width: 100%;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .order-section {
+                width: 95%;
+                padding: 20px;
+            }
+
+            .order-image img {
+                height: 300px;
+            }
+
+            .order-content h1 {
+                font-size: 30px;
+            }
+
+            .order-box {
+                grid-template-columns: 1fr;
+            }
+
+            .order-btn {
+                grid-column: span 1;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+
+        <!-- Logo + Website Name -->
+        <div class="logo">
+            <img src="../logo.jpg" alt="Logo">
+            <br>
+            <p> GROCERY STORE</p>
+
+        </div>
+
+        Navbar 
+         <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="abouts.htm">About</a>
+            <a href="service.htm">Services</a>
+            <a href="contact.htm">Contact</a>
+
+        </nav>
+        <button>sign up</button>
+         <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+    <!-- section start -->
+    <section id="sec">
+        <div id="fruits1">
+            <h1>FRESH FRUIT FOR YOU</h1>
+            <h2>EAT AS <br> YOU WANT</h2>
+            <p>
+                . Eating fresh produce daily improves digestion, helps maintain a healthy weight, and provides natural
+                energy. Making it a habit to fill half to improve overall health and vitalit
+
+            </p>
+            <button>sign up</button>
+            <button>Learn more</button>
+
+        </div>
+        <div id="fruits">
+            <img src="../fr.jpg" alt="">
+        </div>
+        <div id="fruits2">
+
+            <img src="../fr3.jpg" alt="">
+
+
+        </div>
+        <div id="fruits3">
+            <div id="box">
+                <img src="../l1.jpg" alt="">
+                <h3>Eat a banana for a <br> health snack </h3>
+                <p>Vitamin C: Boosts your immune system and skin health. <br>
+                    Fiber: Helps your digestion stay smooth and keeps you full.</p>
+                <div class="boxa">
+                    <h1>1</h1><u style="color: green;">
+                        <h1 style="margin: 30px;">150+</h1>
+                    </u> <br>
+                </div>
+                <div class="boxa">
+                    <h1>2</h1><u style="color: green; margin-top: 20px;">
+                        <h1 style="margin: 30px;">97%</h1>
+                    </u>
+                </div>
+                <div class="boxa">
+                    <h1>3</h1><u style="color: rgb(60, 219, 60);">
+                        <h1 style="margin: 30px;">100% </h1>
+                    </u>
+                </div>
+                <div class="boxa">
+                    <h1>4</h1><u style="color: green;">
+                        <h1>100M+ </h1>
+                    </u>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+    <div id="boxb">
+        <div class="boxb">
+            <h1>OUR PURPOSE IS TO DELIVERY <BR>Fresh fruits for you</h1><br>
+            <p> Eating fresh produce daily improves digestion, helps maintain a healthy weight, and provides natural
+                energy</p>
+        </div>
+        <div class="boxb">
+            <div class="boxbc">
+                <h1>1 . Order your fruits </h1><button> order</button>
+            </div>
+            <div class="boxbc">
+                <h1>2 . Delivery and pickup</h1>
+            </div>
+        </div>
+    </div>
+
+    <div id="boxc">
+        <div class="ca"> <img src="../a.jpg" alt=""></div>
+        <div class="ca"> <img src="../b.jpg" alt=""></div>
+        <div class="ca"> <img src="../c.jpg" alt=""></div>
+        <div class="ca"> <img src="../d.jpg" alt=""></div>
+        <div class="ca"> <img src="../e.jpg" alt=""></div>
+        <div class="ca"> <img src="../f.jpg" alt=""></div>
+        <div class="ca"> <img src="../g.jpg" alt=""></div>
+        <div class="ca"> <img src="../h.jpg" alt=""></div>
+        <div class="ca"> <img src="../fr3.jpg" alt=""></div>
+        <div class="ca"> <img src="../d.jpg" alt=""></div>
+
+    </div>
+
+    <div id="boxd">
+
+
+        <div class="da">
+            <p>Mango <br>⭐⭐⭐⭐⭐</p>
+            <button>Add to cart</button>
+        </div>
+        <div class="db">><p>Butter fruits <br>⭐⭐⭐⭐⭐</p>
+            <button>Add to cart</button>
+        </div>
+        <div class="dc">
+            <p> Cherry<br>⭐⭐⭐⭐⭐</p>
+            <button>Add to cart</button>
+        </div>
+        <div class="dd">><p>Black grapes <br>⭐⭐⭐⭐⭐</p>
+            <button>Add to cart</button>
+        </div>
+        <div class="de">><p>Apple <br>⭐⭐⭐⭐⭐</p>
+            <button>Add to cart</button>
+        </div>
+
+    </div>
+
+    <div id="fruits2">
+
+        <img src="../fr2.jpg" alt="">
+
+
+    </div>
+    <div id="fruits2">
+
+        <h1> subscriber New Sletter</h1>
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health.
+        Boosts your immune system and skin health. <br>
+        <button
+            style="  border-radius: 2px 10px 2px 10px ; border: none; background-color: rgb(13, 237, 28); margin: 30px; height: 30px; width: 100px; color: rgb(253, 253, 253);">Add
+            to cart</button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container"> <!-- About -->
+            <div class="footer-box">
+                <h2>FreshFruit</h2>
+                <p> FreshFruit brings fresh and delicious fruits directly to your home. Eat fresh, stay healthy. </p>
+                <div class="social"> <a href="#">f</a> <a href="#">in</a> <a href="#">𝕏</a> <a href="#">▶</a> </div>
+            </div> <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3> <a href="#">Home</a> <a href="#">About Us</a> <a href="#">Fruits</a> <a
+                    href="#">Orders</a> <a href="#">Contact</a>
+            </div> <!-- Fruits -->
+            <div class="footer-box">
+                <h3>Popular Fruits</h3> <a href="#">🍎 Apple</a> <a href="#">🥭 Mango</a> <a href="#">🍊 Orange</a> <a
+                    href="#">🍌 Banana</a> <a href="#">🍇 Grapes</a>
+            </div> <!-- Contact -->
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>📍 India</p>
+                <p>📞 +91 9876543210</p>
+                <p>✉️ freshfruit@gmail.com</p> <input type="email" placeholder="Your Email"> <button>Subscribe</button>
+            </div>
+        </div> <!-- Bottom Footer -->
+        <div class="footer-bottom">
+            <p>© 2026 FreshFruit. Make by : 🖤Arvind kumar</p>
+        </div>
+    </footer>
+</body>
+
+</html>>
